@@ -3,7 +3,7 @@ from tkinter import messagebox, simpledialog
 
 
 class Expense:
-    """Core logic class -- same as your console version, just reused here."""
+    
 
     def __init__(self, bal):
         self.balance = bal
@@ -31,7 +31,6 @@ class Expense:
 
 
 class ExpenseTrackerApp:
-    """Tkinter GUI wrapper around the Expense class."""
 
     def __init__(self, root):
         self.root = root
@@ -43,7 +42,7 @@ class ExpenseTrackerApp:
 
         self.build_start_screen()
 
-    # ---------- SCREEN 1: Ask for starting balance ----------
+    #Ask for starting balance 
     def build_start_screen(self):
         self.start_frame = tk.Frame(self.root, padx=20, pady=20)
         self.start_frame.pack(expand=True)
@@ -67,7 +66,7 @@ class ExpenseTrackerApp:
         self.start_frame.destroy()   # remove screen 1
         self.build_main_screen()     # show screen 2
 
-    # ---------- SCREEN 2: Main tracker screen ----------
+    #Main tracker screen 
     def build_main_screen(self):
         self.main_frame = tk.Frame(self.root, padx=20, pady=20)
         self.main_frame.pack(expand=True, fill="both")
@@ -138,7 +137,7 @@ class ExpenseTrackerApp:
         self.root.destroy()
 
 
-# ---------- Run the app ----------
+#Run the app
 if __name__ == "__main__":
     root = tk.Tk()
     app = ExpenseTrackerApp(root)
